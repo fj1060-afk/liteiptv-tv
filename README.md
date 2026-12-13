@@ -11,12 +11,12 @@
 3. افتح Downloader واكتب هذا الرابط:
 
 ```
-https://github.com/fj1060-afk/liteiptv-tv/releases/latest/download/LiteIPTV.apk
+https://github.com/fj1060-afk/liteiptv-tv/raw/main/LiteIPTV.apk
 ```
 
 4. ثبّت التطبيق وافتحه. تقدر تدخل اشتراكك بالريموت، أو تصوّر رمز QR بجوالك وتكتبه من الجوال (لازم الجوال والتلفزيون على نفس الواي فاي).
 
-الرابط فوق يجيب آخر نسخة دايماً. التحديث يتثبت فوق النسخة القديمة وتبقى إعداداتك.
+الرابط فوق يجيب آخر نسخة دايماً (الملف `LiteIPTV.apk` في هذا المستودع، ويتبدّل مع كل تحديث). التحديث يتثبت فوق النسخة القديمة وتبقى إعداداتك.
 
 ## وش فيه
 
@@ -33,4 +33,10 @@ https://github.com/fj1060-afk/liteiptv-tv/releases/latest/download/LiteIPTV.apk
 
 ```
 e9:1f:be:62:2f:aa:82:4d:93:c6:7f:ba:b2:eb:9f:5e:b9:28:6a:a8:d5:d4:02:e9:51:a3:19:c2:d5:bf:ab:ea
+```
+
+وبصمة الملف الحالي (SHA-256):
+
+```
+63ca59e5bb84d19e08c8a31bfeff887b0a0ed7a5cc6d7de41d38088111e133d0
 ```
