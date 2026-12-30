@@ -40,5 +40,5 @@ e9:1f:be:62:2f:aa:82:4d:93:c6:7f:ba:b2:eb:9f:5e:b9:28:6a:a8:d5:d4:02:e9:51:a3:19
 وبصمة الملف الحالي (SHA-256):
 
 ```
-d9421341ea6c7d314ad7a75b680c8a7e4cf40fada07ed99d433328a311e83f12
+61b9faa0df9aa418c4973ddbdd09fbbfec74bdee90195627aa053ef2c947f4f3
 ```
